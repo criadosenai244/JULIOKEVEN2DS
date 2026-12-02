@@ -27,7 +27,7 @@ def main(page: ft.Page):
     
         media= (nota1 + nota2 + nota3 + nota4) /4
 
-        if media >= 7:
+        if media >= 8.5:
             resultado.value = "Média: " + str(media) + "Aprovado"
             resultado.color = ft.Colors.GREEN
 
